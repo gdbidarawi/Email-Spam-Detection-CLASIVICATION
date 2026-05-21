@@ -28,7 +28,7 @@ X_train, X_test, y_train, y_test = train_test_split(X, labels, test_size=0.2)
 model = MultinomialNB()
 model.fit(X_train, y_train)
 
-# 5. Predict on a new, unseen email
+#  Predict on a new, unseen email
 test_email_text = ["free money offer"]
 test_email_vectorized = vectorizer.transform(test_email_text)
 prediction = model.predict(test_email_vectorized)
